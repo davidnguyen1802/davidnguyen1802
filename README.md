@@ -1,7 +1,7 @@
 # Hi, I'm Nguyen Chi Duy Khang - David
 
 ### 💫 About Me:
-- 🎓 **Junior student** at Ho Chi Minh City University of Technology - VNU-HCM (Bach Khoa HCM).
+- 🎓 **Senior student** at Ho Chi Minh City University of Technology - VNU-HCM (Bach Khoa HCM).
 - 💻 **Focusing on:** Backend Development (Java / Spring Boot), Data Structures & Algorithms, Database Design, Distributed Systems.
 ---
 

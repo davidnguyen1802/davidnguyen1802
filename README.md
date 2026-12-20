@@ -3,10 +3,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="David Nguyen. Full-stack Developer · Backend · DevOps · AI Engineer. Ho Chi Minh City, Vietnam."></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Java, Spring Boot, Node.js, Express, Go, Python, FastAPI, PostgreSQL, MySQL, Oracle, Redis, Kafka, RabbitMQ, MQTT, MinIO, Docker, Kubernetes, Nginx, Prometheus, Grafana, AWS, Azure, GCP, Vercel, Cloudflare, Git, C++, TypeScript, React, Next.js, Angular"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack. Languages: Java, TypeScript, Go, Python, C++. Backend: Spring Boot, Node.js, Express, NestJS, FastAPI, Kafka, RabbitMQ, MQTT. Database: PostgreSQL, MySQL, Oracle, Redis, Supabase, MinIO. DevOps &amp; Tools: Docker, Kubernetes, Nginx, Prometheus, Grafana, AWS, Azure, GCP, Vercel, Cloudflare, Git, GitHub Actions, Postman. Frontend: React, Next.js, Angular. Mobile: React Native, Expo, Android, iOS."></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 586 commits, 132 prs, 11 issues, 5 stars, 41 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 587 commits, 132 prs, 11 issues, 5 stars, 41 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by bytes: TypeScript 84%, Java 13%, JavaScript 2%, PLpgSQL 1%, Shell 0.2%, Dockerfile &lt;0.1%"></picture>
 </p>
 <p align="center">

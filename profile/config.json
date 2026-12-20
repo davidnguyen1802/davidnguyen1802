@@ -149,6 +149,10 @@
         {
           "name": "Postman",
           "icon": "postman"
+        },
+        {
+          "name": "k6",
+          "icon": "k6"
         }
       ]
     },

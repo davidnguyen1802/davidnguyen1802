@@ -1,0 +1,246 @@
+{
+  "username": "davidnguyen1802",
+  "name": "David Nguyen",
+  "role": "Full-stack Developer · Backend · DevOps · AI Engineer",
+  "location": "Ho Chi Minh City, Vietnam",
+  "stack": [
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "Spring Boot",
+      "icon": "springboot"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "Oracle",
+      "icon": "oracle"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Kafka",
+      "icon": "apachekafka"
+    },
+    {
+      "name": "RabbitMQ",
+      "icon": "rabbitmq"
+    },
+    {
+      "name": "MQTT",
+      "icon": "mqtt"
+    },
+    {
+      "name": "MinIO",
+      "icon": "minio"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "kubernetes"
+    },
+    {
+      "name": "Nginx",
+      "icon": "nginx"
+    },
+    {
+      "name": "Prometheus",
+      "icon": "prometheus"
+    },
+    {
+      "name": "Grafana",
+      "icon": "grafana"
+    },
+    {
+      "name": "AWS",
+      "icon": "aws"
+    },
+    {
+      "name": "Azure",
+      "icon": "azure"
+    },
+    {
+      "name": "GCP",
+      "icon": "googlecloud"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    },
+    {
+      "name": "Cloudflare",
+      "icon": "cloudflare"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Angular",
+      "icon": "angular"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DA-EC-System / Commerio",
+      "url": "https://github.com/DA-EC-System",
+      "description": "Capstone: enterprise e-commerce platform. Modular-monolith Node.js/TypeScript API with Kafka, Redis, SSE and VNPay/MoMo/ZaloPay payments.",
+      "language": "TypeScript",
+      "tags": [
+        "kafka",
+        "postgresql",
+        "next.js"
+      ]
+    },
+    {
+      "name": "BookingManagement-AIRKNT",
+      "url": "https://github.com/davidnguyen1802/BookingManagement-AIRKNT",
+      "description": "Full-stack booking marketplace for short-term stays: guests book, hosts list, admins moderate.",
+      "language": "Java",
+      "tags": [
+        "spring-boot",
+        "angular",
+        "mysql"
+      ]
+    },
+    {
+      "name": "SmartHome_BE",
+      "url": "https://github.com/davidnguyen1802/SmartHome_BE",
+      "description": "Smart-home IoT backend: MQTT sensor telemetry from Adafruit IO, device control and an SSE live dashboard.",
+      "language": "Java",
+      "tags": [
+        "mqtt",
+        "sse",
+        "postgresql"
+      ]
+    },
+    {
+      "name": "Backend-api-Bokument",
+      "url": "https://github.com/davidnguyen1802/Backend-api-Bokument",
+      "description": "Document-sharing REST API with JWT auth, tagging, S3 file storage and PDF processing.",
+      "language": "Java",
+      "tags": [
+        "jwt",
+        "s3",
+        "postgresql"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/khang.nguyen.david05/",
+      "icon": "facebook",
+      "handle": "khang.nguyen.david05"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/davidnguyen1802",
+      "icon": "github",
+      "handle": "davidnguyen1802"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/khang-swe/",
+      "icon": "linkedin",
+      "handle": "in/khang-swe"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:ncduykhang.05@gmail.com",
+      "icon": "gmail",
+      "handle": "ncduykhang.05@gmail.com"
+    }
+  ],
+  "languages": {
+    "top": 6,
+    "ignore": [
+      "HTML",
+      "CSS",
+      "SCSS",
+      "Less",
+      "PowerShell"
+    ],
+    "extraRepos": [
+      "DA-EC-System/commerio-backend",
+      "DA-EC-System/FE"
+    ]
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

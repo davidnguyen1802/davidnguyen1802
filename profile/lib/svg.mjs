@@ -42,50 +42,43 @@ export function rng(seedText) {
   };
 }
 
-// Every animated element goes: hidden -> (overshoot) -> finished, holds,
-// fades out at `clear`, and rebuilds when the loop restarts. The element's
-// own (non-animated) style is always the finished state, so with
-// prefers-reduced-motion (animation: none) the card is simply complete.
+// Every animated element plays once when the card loads: hidden ->
+// (overshoot) -> finished, then stays put. The element's own (non-animated)
+// style is always the finished state, so after the animation, and with
+// prefers-reduced-motion (animation: none), the card is simply complete.
 const STATES = {
   pop: {
     from: 'opacity:0;transform:scale(.25)',
     over: 'opacity:1;transform:scale(1.18)',
     to: 'opacity:1;transform:scale(1)',
-    out: 'opacity:0;transform:scale(1)',
   },
   fade: {
     from: 'opacity:0;transform:translateX(-12px)',
     to: 'opacity:1;transform:translateX(0)',
-    out: 'opacity:0;transform:translateX(0)',
   },
   rise: {
     from: 'opacity:0;transform:translateY(10px)',
     to: 'opacity:1;transform:translateY(0)',
-    out: 'opacity:0;transform:translateY(0)',
   },
   drop: {
     from: 'opacity:0;transform:translateY(-90px)',
     over: 'opacity:1;transform:translateY(3px)',
     to: 'opacity:1;transform:translateY(0)',
-    out: 'opacity:0;transform:translateY(0)',
   },
   flip: {
     from: 'opacity:0;transform:scaleX(0)',
     over: 'opacity:1;transform:scaleX(1.08)',
     to: 'opacity:1;transform:scaleX(1)',
-    out: 'opacity:0;transform:scaleX(1)',
   },
   grow: {
     from: 'opacity:0;transform:scaleX(0)',
     to: 'opacity:1;transform:scaleX(1)',
-    out: 'opacity:0;transform:scaleX(1)',
   },
   draw: {
     from: 'opacity:1;stroke-dashoffset:1;animation-timing-function:linear',
     to: 'opacity:1;stroke-dashoffset:0',
-    out: 'opacity:0;stroke-dashoffset:0',
   },
-  show: { from: 'opacity:0', to: 'opacity:1', out: 'opacity:0' },
+  show: { from: 'opacity:0', to: 'opacity:1' },
 };
 
 export class Card {
@@ -96,13 +89,11 @@ export class Card {
    * @param {number} o.h
    * @param {object} o.theme
    * @param {string} o.label   accessible title
-   * @param {number} [o.T]     loop length in seconds (10-14)
+   * @param {number} [o.T]     timeline length in seconds
    * @param {boolean} [o.sample] draw the "Sample data" badge
    */
   constructor({ id, w, h, theme, label, T = 12, sample = false }) {
     Object.assign(this, { id, w, h, theme, label, T, sample });
-    this.clear = T - 1.3; // start of the clear phase
-    this.clearDur = 0.5;
     this.parts = [];
     this.defs = [];
     this.css = [];
@@ -123,7 +114,7 @@ export class Card {
   /** Returns attributes that run animation `type` starting `at` seconds in. */
   anim(type, at, dur = 0.45, origin) {
     const q = (x) => Math.round(x * 50); // 20 ms steps
-    at = Math.max(0, Math.min(at, this.clear - dur - 0.05));
+    at = Math.max(0, Math.min(at, this.T - dur));
     const name = `${type}${q(at)}_${q(dur)}`;
     if (!this.keyframes.has(name)) {
       const s = STATES[type];
@@ -131,9 +122,7 @@ export class Card {
       const d = q(dur) / 50;
       const frames = [`0%,${this.pct(a)}{${s.from}}`];
       if (s.over) frames.push(`${this.pct(a + d * 0.65)}{${s.over}}`);
-      frames.push(`${this.pct(a + d)},${this.pct(this.clear)}{${s.to}}`);
-      frames.push(`${this.pct(this.clear + this.clearDur)}{${s.out}}`);
-      frames.push(`100%{${s.from.replace(/;animation-timing-function:linear/, '')}}`);
+      frames.push(`${this.pct(a + d)},100%{${s.to}}`);
       this.keyframes.set(name, `@keyframes ${name}{${frames.join('')}}`);
       this.classes.set(name, `k${this.classes.size.toString(36)}`);
     }
@@ -216,7 +205,7 @@ export class Card {
     const style = [
       ...fontCss,
       `text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}`,
-      `.a{animation-duration:${this.T}s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.2,.75,.3,1);transform-box:fill-box;transform-origin:center}`,
+      `.a{animation-duration:${this.T}s;animation-iteration-count:1;animation-timing-function:cubic-bezier(.2,.75,.3,1);transform-box:fill-box;transform-origin:center}`,
       ...this.css,
       ...this.keyframes.values(),
       ...animCss,

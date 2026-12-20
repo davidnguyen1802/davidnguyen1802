@@ -518,7 +518,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;whit
 <rect x="702" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" class="a k1j"/>
 <rect x="702" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" class="a k1k"/>
 <rect x="702" y="156" width="13" height="13" rx="2.5" fill="#24100F" class="a k1l"/>
-<rect x="702" y="172" width="13" height="13" rx="2.5" fill="#24100F" class="a k1l"/>
+<rect x="702" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" class="a k1l"/>
 <rect x="702" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" class="a k1m"/>
 <rect x="718" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" class="a k1k"/>
 <rect x="718" y="108" width="13" height="13" rx="2.5" fill="#24100F" class="a k1k"/>
@@ -608,7 +608,6 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;whit
 <rect x="894" y="172" width="13" height="13" rx="2.5" fill="#24100F" class="a k21"/>
 <rect x="894" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" class="a k21"/>
 <rect x="910" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" class="a k1z"/>
-<rect x="910" y="108" width="13" height="13" rx="2.5" fill="#24100F" class="a k20"/>
 <g class="a k22"><rect x="812.5" y="106.5" width="16" height="16" rx="4" fill="none" stroke="#E1141A" stroke-width="1.5" stroke-opacity=".55"/><rect x="814" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E"/></g>
 <g class="a k23"><rect x="812.5" y="122.5" width="16" height="16" rx="4" fill="none" stroke="#E1141A" stroke-width="1.5" stroke-opacity=".55"/><rect x="814" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E"/></g>
 <g class="a k24"><rect x="812.5" y="138.5" width="16" height="16" rx="4" fill="none" stroke="#E1141A" stroke-width="1.5" stroke-opacity=".55"/><rect x="814" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E"/></g>
@@ -633,7 +632,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;whit
 <text x="100" y="234" font-size="12" fill="#A98F8B">Longest streak</text>
 <text x="971" y="76" font-size="13" fill="#A98F8B" class="a k2s">Total contributions</text>
 <text x="971" y="104" font-size="24" font-weight="700" fill="#FBF3EC" class="a k2t">1,826</text>
-<text x="971" y="122" font-size="12" fill="#A98F8B" class="a k2u">Dec 21, 2025 – Dec 21, 2026</text>
+<text x="971" y="122" font-size="12" fill="#A98F8B" class="a k2u">Dec 21, 2025 – Dec 20, 2026</text>
 <text x="971" y="150" font-size="13" fill="#A98F8B" class="a k2v">Current streak</text>
 <text x="971" y="178" font-size="24" font-weight="700" fill="#FBF3EC" class="a k2w">2 days</text>
 <text x="971" y="196" font-size="12" fill="#A98F8B" class="a k2x">Dec 19, 2026 – Dec 20, 2026</text>

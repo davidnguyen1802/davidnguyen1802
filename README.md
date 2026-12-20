@@ -6,7 +6,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Java, Spring Boot, Node.js, Express, Go, Python, FastAPI, PostgreSQL, MySQL, Oracle, Redis, Kafka, RabbitMQ, MQTT, MinIO, Docker, Kubernetes, Nginx, Prometheus, Grafana, AWS, Azure, GCP, Vercel, Cloudflare, Git, C++, TypeScript, React, Next.js, Angular"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 585 commits, 362 prs, 66 issues, 5 stars, 41 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 586 commits, 132 prs, 11 issues, 5 stars, 41 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by bytes: TypeScript 84%, Java 13%, JavaScript 2%, PLpgSQL 1%, Shell 0.2%, Dockerfile &lt;0.1%"></picture>
 </p>
 <p align="center">

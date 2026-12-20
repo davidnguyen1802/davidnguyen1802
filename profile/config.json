@@ -5,128 +5,190 @@
   "location": "Ho Chi Minh City, Vietnam",
   "stack": [
     {
-      "name": "Java",
-      "icon": "openjdk"
+      "group": "Languages",
+      "items": [
+        {
+          "name": "Java",
+          "icon": "java"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript"
+        },
+        {
+          "name": "Go",
+          "icon": "go"
+        },
+        {
+          "name": "Python",
+          "icon": "python"
+        },
+        {
+          "name": "C++",
+          "icon": "cplusplus"
+        }
+      ]
     },
     {
-      "name": "Spring Boot",
-      "icon": "springboot"
+      "group": "Backend",
+      "items": [
+        {
+          "name": "Spring Boot",
+          "icon": "springboot"
+        },
+        {
+          "name": "Node.js",
+          "icon": "nodedotjs"
+        },
+        {
+          "name": "Express",
+          "icon": "express"
+        },
+        {
+          "name": "NestJS",
+          "icon": "nestjs"
+        },
+        {
+          "name": "FastAPI",
+          "icon": "fastapi"
+        },
+        {
+          "name": "Kafka",
+          "icon": "apachekafka"
+        },
+        {
+          "name": "RabbitMQ",
+          "icon": "rabbitmq"
+        },
+        {
+          "name": "MQTT",
+          "icon": "mqtt"
+        }
+      ]
     },
     {
-      "name": "Node.js",
-      "icon": "nodedotjs"
+      "group": "Database",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql"
+        },
+        {
+          "name": "MySQL",
+          "icon": "mysql"
+        },
+        {
+          "name": "Oracle",
+          "icon": "oracle"
+        },
+        {
+          "name": "Redis",
+          "icon": "redis"
+        },
+        {
+          "name": "Supabase",
+          "icon": "supabase"
+        },
+        {
+          "name": "MinIO",
+          "icon": "minio"
+        }
+      ]
     },
     {
-      "name": "Express",
-      "icon": "express"
+      "group": "DevOps & Tools",
+      "items": [
+        {
+          "name": "Docker",
+          "icon": "docker"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "kubernetes"
+        },
+        {
+          "name": "Nginx",
+          "icon": "nginx"
+        },
+        {
+          "name": "Prometheus",
+          "icon": "prometheus"
+        },
+        {
+          "name": "Grafana",
+          "icon": "grafana"
+        },
+        {
+          "name": "AWS",
+          "icon": "aws"
+        },
+        {
+          "name": "Azure",
+          "icon": "azure"
+        },
+        {
+          "name": "GCP",
+          "icon": "googlecloud"
+        },
+        {
+          "name": "Vercel",
+          "icon": "vercel"
+        },
+        {
+          "name": "Cloudflare",
+          "icon": "cloudflare"
+        },
+        {
+          "name": "Git",
+          "icon": "git"
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "githubactions"
+        },
+        {
+          "name": "Postman",
+          "icon": "postman"
+        }
+      ]
     },
     {
-      "name": "Go",
-      "icon": "go"
+      "group": "Frontend",
+      "items": [
+        {
+          "name": "React",
+          "icon": "react"
+        },
+        {
+          "name": "Next.js",
+          "icon": "nextdotjs"
+        },
+        {
+          "name": "Angular",
+          "icon": "angular"
+        }
+      ]
     },
     {
-      "name": "Python",
-      "icon": "python"
-    },
-    {
-      "name": "FastAPI",
-      "icon": "fastapi"
-    },
-    {
-      "name": "PostgreSQL",
-      "icon": "postgresql"
-    },
-    {
-      "name": "MySQL",
-      "icon": "mysql"
-    },
-    {
-      "name": "Oracle",
-      "icon": "oracle"
-    },
-    {
-      "name": "Redis",
-      "icon": "redis"
-    },
-    {
-      "name": "Kafka",
-      "icon": "apachekafka"
-    },
-    {
-      "name": "RabbitMQ",
-      "icon": "rabbitmq"
-    },
-    {
-      "name": "MQTT",
-      "icon": "mqtt"
-    },
-    {
-      "name": "MinIO",
-      "icon": "minio"
-    },
-    {
-      "name": "Docker",
-      "icon": "docker"
-    },
-    {
-      "name": "Kubernetes",
-      "icon": "kubernetes"
-    },
-    {
-      "name": "Nginx",
-      "icon": "nginx"
-    },
-    {
-      "name": "Prometheus",
-      "icon": "prometheus"
-    },
-    {
-      "name": "Grafana",
-      "icon": "grafana"
-    },
-    {
-      "name": "AWS",
-      "icon": "aws"
-    },
-    {
-      "name": "Azure",
-      "icon": "azure"
-    },
-    {
-      "name": "GCP",
-      "icon": "googlecloud"
-    },
-    {
-      "name": "Vercel",
-      "icon": "vercel"
-    },
-    {
-      "name": "Cloudflare",
-      "icon": "cloudflare"
-    },
-    {
-      "name": "Git",
-      "icon": "git"
-    },
-    {
-      "name": "C++",
-      "icon": "cplusplus"
-    },
-    {
-      "name": "TypeScript",
-      "icon": "typescript"
-    },
-    {
-      "name": "React",
-      "icon": "react"
-    },
-    {
-      "name": "Next.js",
-      "icon": "nextdotjs"
-    },
-    {
-      "name": "Angular",
-      "icon": "angular"
+      "group": "Mobile",
+      "items": [
+        {
+          "name": "React Native",
+          "icon": "react"
+        },
+        {
+          "name": "Expo",
+          "icon": "expo"
+        },
+        {
+          "name": "Android",
+          "icon": "android"
+        },
+        {
+          "name": "iOS",
+          "icon": "apple"
+        }
+      ]
     }
   ],
   "projects": [

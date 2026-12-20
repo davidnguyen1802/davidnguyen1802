@@ -135,35 +135,74 @@ export function header({ config, theme }) {
 }
 
 // 2. Stack ------------------------------------------------------------------
+// Groups (Languages, Backend, ...) down the left; each group's tools flow as
+// chips (logo + name) to the right, wrapping as needed.
 export function stack({ config, theme }) {
-  const items = config.stack.slice(0, 40);
-  // As few rows as possible with at most 10 tiles each, spread evenly
-  // (never fewer than 8 per row, so tiles stay a sensible size).
-  const per = Math.max(8, Math.ceil(items.length / Math.ceil(items.length / 10)));
-  const gap = per > 8 ? 14 : 16;
-  const inner = 1200;
-  const tile = Math.floor((inner - (per - 1) * gap) / per);
-  const logo = Math.round(tile * 0.35);
-  const y0 = 66;
-  const rows = Math.ceil(items.length / per);
-  const H = y0 + rows * tile + (rows - 1) * gap + 34;
-  const c = new Card({ id: 'stack', w: FULL, h: H, theme, label: `Stack: ${items.map((s) => s.name).join(', ')}` });
-  c.add(c.bar('ls ~/stack'));
-  items.forEach((s, i) => {
-    const row = Math.floor(i / per);
-    const inRow = Math.min(per, items.length - row * per);
-    const x0 = (FULL - (inRow * tile + (inRow - 1) * gap)) / 2;
-    const x = x0 + (i % per) * (tile + gap);
-    const y = y0 + row * (tile + gap);
-    const maxChars = Math.floor((tile - 12) / charW(13));
-    const fs = tile >= 130 && s.name.length <= 15 ? 14 : 13;
+  const groups = config.stack[0]?.items ? config.stack : [{ group: 'Stack', items: config.stack }];
+  const { sq, sub, border, accent } = theme;
+  const labelX = 40;
+  const x0 = 272;
+  const xMax = FULL - 40;
+  const chipH = 46;
+  const rowGap = 10;
+  const groupGap = 30;
+  const fs = 16;
+  const logo = 24;
+  const chipW = (name) => Math.round(14 + logo + 10 + charW(fs) * name.length + 16);
+
+  // Lay out first, so the card knows its height.
+  let y = 74;
+  const placed = groups.map((g) => {
+    const chips = [];
+    let x = x0;
+    let rowY = y;
+    for (const item of g.items) {
+      const w = chipW(item.name);
+      if (x > x0 && x + w > xMax) {
+        x = x0;
+        rowY += chipH + rowGap;
+      }
+      chips.push({ ...item, x, y: rowY, w });
+      x += w + rowGap;
+    }
+    const block = { ...g, y, chips, bottom: rowY + chipH };
+    y = block.bottom + groupGap;
+    return block;
+  });
+  const H = y - groupGap + 34;
+  const all = groups.flatMap((g) => g.items);
+  const c = new Card({
+    id: 'stack',
+    w: FULL,
+    h: H,
+    theme,
+    label: `Stack. ${groups.map((g) => `${g.group}: ${g.items.map((i) => i.name).join(', ')}`).join('. ')}.`,
+  });
+  c.add(c.bar(`ls ~/stack  ·  ${all.length} tools`));
+
+  let n = 0;
+  placed.forEach((g, gi) => {
+    const at = 0.2 + gi * 0.2;
+    if (gi > 0) {
+      const ly = g.y - groupGap / 2;
+      c.add(`<path d="M${labelX} ${ly}H${xMax}" stroke="${border}" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round" pathLength="1"${c.anim('show', at, 0.4)}/>`);
+    }
+    const cy = g.y + chipH / 2;
     c.add(
-      `<g${c.anim('flip', 0.25 + i * 0.09, 0.5)}>`,
-      `<rect x="${r(x)}" y="${y}" width="${tile}" height="${tile}" rx="12" fill="${theme.sq[0]}" stroke="${theme.border}" stroke-width="1.5"/>`,
-      icon(s.icon, r(x + tile / 2 - logo / 2), Math.round(y + tile * 0.2), logo, theme.accent),
-      c.text(x + tile / 2, y + tile - Math.round(tile * 0.17), fit(s.name, maxChars), { size: fs, anchor: 'middle' }),
-      `</g>`,
+      `<rect x="${labelX}" y="${cy - 7}" width="14" height="14" rx="3" fill="${sq[Math.min(4, 2 + (gi % 3))]}"${c.anim('pop', at, 0.35)}/>`,
+      c.text(labelX + 26, cy + 6, g.group, { size: 18, weight: 700, attrs: c.anim('fade', at + 0.05, 0.4) }),
+      c.text(labelX + 26, cy + 28, `${g.items.length} tool${g.items.length === 1 ? '' : 's'}`, { size: 13, fill: sub, attrs: c.anim('fade', at + 0.1, 0.4) }),
     );
+    for (const chip of g.chips) {
+      c.add(
+        `<g${c.anim('pop', at + 0.15 + n * 0.05, 0.35)}>`,
+        `<rect x="${chip.x}" y="${chip.y}" width="${chip.w}" height="${chipH}" rx="10" fill="${sq[0]}" stroke="${border}" stroke-width="1.5"/>`,
+        icon(chip.icon, chip.x + 14, chip.y + (chipH - logo) / 2, logo, accent),
+        c.text(chip.x + 14 + logo + 10, chip.y + chipH / 2 + 5.5, chip.name, { size: fs }),
+        `</g>`,
+      );
+      n++;
+    }
   });
   return c;
 }

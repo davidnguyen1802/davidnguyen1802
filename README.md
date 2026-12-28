@@ -17,7 +17,7 @@
 </p>
 <p align="center">
 <a href="https://github.com/DA-EC-System"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="DA-EC-System / Commerio: Capstone: enterprise e-commerce platform. Modular-monolith Node.js/TypeScript API with Kafka, Redis, SSE and VNPay/MoMo/ZaloPay payments."></picture></a>
-<a href="https://github.com/davidnguyen1802/BookingManagement-AIRKNT"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="BookingManagement-AIRKNT: Full-stack booking marketplace for short-term stays: guests book, hosts list, admins moderate."></picture></a>
+<a href="https://github.com/davidnguyen1802/AssistantMerchant-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="AssistantMerchant-AI: ShopMate: AI sales assistant for fashion shops on web chat, Messenger and Telegram, with photo search and draft orders."></picture></a>
 </p>
 <p align="center">
 <a href="https://github.com/davidnguyen1802/SmartHome_BE"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="SmartHome_BE: Smart-home IoT backend: MQTT sensor telemetry from Adafruit IO, device control and an SSE live dashboard."></picture></a>

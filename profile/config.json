@@ -208,14 +208,14 @@
       ]
     },
     {
-      "name": "BookingManagement-AIRKNT",
-      "url": "https://github.com/davidnguyen1802/BookingManagement-AIRKNT",
-      "description": "Full-stack booking marketplace for short-term stays: guests book, hosts list, admins moderate.",
-      "language": "Java",
+      "name": "AssistantMerchant-AI",
+      "url": "https://github.com/davidnguyen1802/AssistantMerchant-AI",
+      "description": "ShopMate: AI sales assistant for fashion shops on web chat, Messenger and Telegram, with photo search and draft orders.",
+      "language": "TypeScript",
       "tags": [
-        "spring-boot",
-        "angular",
-        "mysql"
+        "claude-api",
+        "next.js",
+        "supabase"
       ]
     },
     {
